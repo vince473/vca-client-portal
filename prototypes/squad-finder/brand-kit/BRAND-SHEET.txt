@@ -1,0 +1,37 @@
+SQUAD FINDER™ — BRAND KIT
+Created & designed by Nathan Evander · Co-designed & engineered by Vince Carol · VCA OS
+Site: https://squadfinder.vca-os.com
+
+FOLDERS
+logo/         Logos with transparent backgrounds (put on any dark video or image)
+  squad-finder-emblem-2048.png / -512.png   The hex lightning badge alone
+  squad-finder-emblem.svg                   Same badge, scales to any size
+  squad-finder-wordmark.png                 "SQUAD / FINDER" stacked text
+  squad-finder-logo-stacked.png             Badge + wordmark together
+  squad-finder-logo-horizontal-white-text   Badge + name in one line, for dark backgrounds
+  squad-finder-logo-horizontal-dark-text    Same, for light backgrounds
+  squad-finder-app-icon-512.png             App icon on black
+end-cards/    Finished logo screens to end a video or post (logo, tagline, URL)
+  9x16 (TikTok, Reels, Shorts, Stories) · 4x5 (Instagram feed) · 3x4 · 1x1 · 16x9 (YouTube)
+  share-card 1200x630 (link previews)
+backgrounds/  The same dark red storm backgrounds with no text, in every size, to build your own
+video/        The 15-second commercial (1080p, with sound)
+
+COLORS
+  Void black   #060507   main background
+  Blood red    #E0102E   FINDER, buttons, glow
+  Ember red    #FF4458   highlights
+  Volt         #C9B6FF   lightning, links, accents
+  White        #FFFFFF / #EFE9F1  text
+  PS5 blue #8FB2FF · Xbox green #7FE08F
+
+FONTS (free on Google Fonts)
+  Saira Extra Condensed (ExtraBold 800) — headlines, uppercase
+  Barlow (SemiBold 600) — small text
+  JetBrains Mono (Bold 700) — codes, URLs, platform tags
+
+RULES
+  Always write it Squad Finder™ (with the ™) the first time it appears.
+  Keep "© ℗ 2026 VCA OS" small somewhere on finished promos.
+  Dark backgrounds only — the logo is built to glow on black.
+  Don't use Capcom / Monster Hunter logos or game art; game names in plain text are fine.
